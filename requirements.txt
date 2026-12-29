@@ -1,0 +1,5 @@
+azure-ai-projects>=2.3.0
+azure-ai-textanalytics>=5.4.0
+azure-identity>=1.19.0
+python-dotenv>=1.0.0
+pytest>=8.0
